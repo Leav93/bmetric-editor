@@ -769,7 +769,9 @@
     function leer(nombre) {
       var datos = zip[nombre];
       if (!datos) throw new Error("no es un archivo de Excel (.xlsx)");
-      return xml(deUtf8.decode(datos));
+      // Como cualquier lector de XML (y openpyxl en la app): \r\n y \r sueltos
+      // cuentan como \n. En Windows los textos con salto de línea traían \r\n.
+      return xml(deUtf8.decode(datos).replace(/\r\n?/g, "\n"));
     }
     var libroXml = leer("xl/workbook.xml");
     var rels = {};
