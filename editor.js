@@ -1516,7 +1516,7 @@
         h("div", { style: "font-size:13px;line-height:1.5", text: "Abre la entrega aquí mismo («Abrir .bmpack…») para ver quién la hizo, revisar cada pregunta y probar la calificación. Si la aprueba, marca la revisión y descarga la versión final: sin nombres ni correos de estudiantes, con autor «BMetric»." })));
     }
     der.appendChild(h("div", { class: "tarjeta" }, h("h2", { text: "Para el terapeuta" }),
-      h("div", { style: "font-size:13px;line-height:1.5", text: "Recibe solo la versión final. En BMetric: Técnicas → Cuestionarios digitales → Importar paquete. La app la vuelve a revisar al importarla." })));
+      h("div", { style: "font-size:13px;line-height:1.5", text: "Recibe solo la versión final. En BMetric: Recursos → Cuestionarios digitales → Importar paquete. La app la vuelve a revisar al importarla." })));
     main.appendChild(der);
   }
 

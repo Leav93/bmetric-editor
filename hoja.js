@@ -516,7 +516,7 @@
     "varias con « y ». En «Alerta si» va solo la condición: «>= 7».",
     "8. Solo material de uso libre, propio o con permiso. Copia el texto oficial tal cual y anota " +
     "con qué versión lo cotejaste.",
-    "9. Para probarlo: en BMetric Clinic, Técnicas → Cuestionarios digitales → Importar paquete… " +
+    "9. Para probarlo: en BMetric Clinic, Recursos → Cuestionarios digitales → Importar paquete… " +
     "y elige este archivo. Verás los errores con la hoja y la fila.",
     "",
     "Las fórmulas de Excel no se usan: escribe los valores."
